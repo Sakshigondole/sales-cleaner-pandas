@@ -1,0 +1,2 @@
+OrderID,Customer,Product,Quantity,Price,Status,Category,MRP
+101.0,Rohit,Shoes,2.0,1200,Completed,Footwear,1200

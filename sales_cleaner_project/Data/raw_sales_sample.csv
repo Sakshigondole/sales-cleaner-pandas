@@ -1,0 +1,6 @@
+OrderID,Customer,Product,Quantity,Price,Status
+101.0,Rohit,Shoes,2.0,1200,Completed
+102.0,Sneha,Bag,-1.0,1500,Completed
+,Amit,Shoes,3.0,1200,Returned
+104.0,,Watch,1.0,2000,Completed
+105.0,Pooja,Bag,,1500,
